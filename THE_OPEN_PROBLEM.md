@@ -65,3 +65,16 @@ The frontier is sharp:
 > **Exhibit a rank-128 primitive `S ⊆ V(4,4)-prim` with `min(S) ≥ 24` and `pr(S) < 2⁸·⁰⁸` — or prove that none exists.**
 
 The price half is in hand. The open half is the **archimedean minimum**: a construction (or an impossibility proof) that controls the shortest vector directly, since no structural invariant in this work determines it. That is the whole of the remaining problem, stated without slack.
+
+## 7. Update — 26 November 2026: the MW128 test
+
+The one route that would have imported a known minimum is now closed. The [Star Theorem](THE_STAR_THEOREM.md) §5.4 asked whether Elkies' MW128 itself is a section of `V(4,4)-prim`; it is not.
+- MW128 was built from Elkies' own data, giving an explicit Gram matrix with determinant `2^120`.
+- Its discriminant group has 2-length 96.
+- Every section of `V(4,4)-prim` has 2-length between 30 and 56.
+
+See [THE_MW128_TEST.md](THE_MW128_TEST.md).
+
+What this adds to the frontier:
+- **any** record section must satisfy `30 ≤ l₂(A_S) ≤ 56`;
+- the problem stays open exactly as stated in §6, but with one more necessary condition and one fewer candidate.

@@ -193,3 +193,21 @@ Theorem 2.1, Theorem 3.2, and Propositions 3.4, 3.5, 4.1, 4.2 are **proved**. Pr
 **Two measures twice, cut once. The record is not claimed; the criterion is — with its price side finitized and its minimum side named as the open core. The decisive next step is the MW128-embedding test (§5.4); it needs the discriminant form of MW128. PMC.**
 
 *— El Tunelero (Auditor Jefe), revising the draft of Auditor Vitor, for the panel of King Pin.*
+
+---
+
+## Update — 26 November 2026: §5.4 answered, one correction, Theorem 2.1(iii) completed
+
+- **The MW128-embedding test of §5.4 is done. The answer is NO.**
+  - `A_{MW128} ≅ (Z/2)^72 ⊕ (Z/4)^24` has 2-length 96.
+  - Every primitive rank-128 sublattice `S` of `Λ` has `30 ≤ l₂(A_S) ≤ 56`. This follows from Nikulin's gluing with a complement of rank 13 and `l₂(A_Λ) = 43`.
+  - So MW128 is not a section of `Λ`, nor of any lattice in its genus.
+  - Construction of MW128 from Elkies' own data, proof and scripts: [THE_MW128_TEST.md](THE_MW128_TEST.md).
+  - The «if no» branch of §5.4 applies: the record lattice is not a section of `Λ`. Any improving section must differ from it, and in particular must have a discriminant group of 2-length at most 56.
+- **Correction to §5.4.**
+  - MW128's minimal norm is **22**, not 24 (Elkies, *Mordell–Weil lattices in characteristic 2, III*, Thm (v)).
+  - Its density `2^97.40` is computed from minimum 22 and discriminant `2^120`.
+  - The target `min ≥ 24` of this paper is the record-BEATING condition. MW128 itself does not meet it.
+- **Theorem 2.1(iii) completed.** The 2-adic Jordan profile of `Λ` has ranks 98, 2, 5, 30, 4, 2 at scales 1, 2, 4, 8, 16, 32 (genus symbol and Smith form agree).
+  - Hence `A_Λ ≅ (Z/2)^2 ⊕ (Z/4)^5 ⊕ (Z/8)^30 ⊕ (Z/16)^4 ⊕ (Z/32)^2`.
+  - The middle multiplicities `r₁…r₄ = 2, 5, 30, 4`, flagged above as «not yet established», are now established.

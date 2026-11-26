@@ -41,6 +41,7 @@ These are the results original to this work, all about `V(4,4)-prim`, all byte-e
 | **[The Steel Theorem](THE_STEEL_THEOREM.md)** | The dual of `V(4,4)-prim` integerizes at exactly `2⁵`, and its cheap functionals carry a `2`-adic denominator ladder **capped at `2⁴`** (the Wild Tooth tower depth at 2). The price of a cut is a determinant over that ladder, with floor `2⁵·⁵⁸⁵` — read from structure, not stumbled on by search. |
 | **[The Closure Theorem](THE_CLOSURE_THEOREM.md)** | The catalogue of chorus **support-types** of lattice vectors is **finite and closed** — no new type is born at any norm, the same finite set across every stratum (rooted in the ten `3+3` bipartitions of `K₆`). This turns an intractable `~10¹⁷·⁵`-node enumeration into finite, type-by-type bookkeeping. |
 | **[The Katana Steel Method](THE_KATANA_STEEL_METHOD.md)** | The generation recipe underlying Steel: reduce the scaled integer dual (`32·G⁻¹`) by LLL then BKZ-24 in coordinate form, read short vectors and their pair-combinations, weigh each exact dual-norm. A method (`φ`-free, byte-exact), promoted to structure by the Steel Theorem. |
+| **[The MW128 Test](THE_MW128_TEST.md)** *(26 Nov 2026)* | Elkies' record lattice MW128, rebuilt from his own data into an explicit Gram matrix (det `2^120`), is **not** a section of `V(4,4)-prim`: its discriminant group has 2-length 96, while every section has 2-length between **30 and 56** (Nikulin gluing with a rank-13 complement). Closes the Star Theorem's §5.4 test, corrects MW128's minimum to 22, and completes the 2-adic Jordan profile of the lattice. |
 
 ---
 
@@ -64,7 +65,7 @@ These are the results original to this work, all about `V(4,4)-prim`, all byte-e
 
 ## Status, in one line
 
-The price side is solved (a cut at price `2⁷·⁹⁰⁶⁹ < 2⁸·⁰⁸` exists, byte-exact); the minimum side (`min ≥ 24`) is archimedean and **open**. The obstruction to the minimum — the norm-12 wall — is now understood as an object: classified in closed form, censused exactly, and its most symmetric attack routes sealed with certificates; the minimum itself nonetheless remains archimedean, decided only by exact computation, not by any structural invariant. Full accounting: **[THE_OPEN_PROBLEM.md](THE_OPEN_PROBLEM.md)**.
+The price side is solved (a cut at price `2⁷·⁹⁰⁶⁹ < 2⁸·⁰⁸` exists, byte-exact); the minimum side (`min ≥ 24`) is archimedean and **open**. The obstruction to the minimum — the norm-12 wall — is now understood as an object: classified in closed form, censused exactly, and its most symmetric attack routes sealed with certificates; the minimum itself nonetheless remains archimedean, decided only by exact computation, not by any structural invariant. Full accounting: **[THE_OPEN_PROBLEM.md](THE_OPEN_PROBLEM.md)**. *Update, 26 Nov 2026:* the import route is closed — MW128 itself is not a section ([THE_MW128_TEST.md](THE_MW128_TEST.md)) — and every candidate section must have a discriminant group of 2-length between 30 and 56.
 
 ## Discipline
 
@@ -87,6 +88,8 @@ The price side is solved (a cut at price `2⁷·⁹⁰⁶⁹ < 2⁸·⁰⁸` exi
 | [`THE_STEEL_THEOREM.md`](THE_STEEL_THEOREM.md) | the dual `2`-adic ladder and the price floor |
 | [`THE_CLOSURE_THEOREM.md`](THE_CLOSURE_THEOREM.md) | finite, closed support-type catalogue |
 | [`THE_KATANA_STEEL_METHOD.md`](THE_KATANA_STEEL_METHOD.md) | the dual-functional generation method |
+| [`THE_MW128_TEST.md`](THE_MW128_TEST.md) | MW128 is not a section; the 30–56 length bound *(26 Nov 2026)* |
+| [`mw128/`](mw128/) | explicit Gram matrix of MW128, the lattice's own Gram, and the Sage scripts |
 | [`THE_SWEET_LIE_THEOREM.md`](THE_SWEET_LIE_THEOREM.md) | the fourfold rank engine *(shared)* |
 | [`THE_WATERMARK_THEOREM.md`](THE_WATERMARK_THEOREM.md) | surface discriminant order *(shared)* |
 | [`THE_DOUBLE_LADDER_THEOREM.md`](THE_DOUBLE_LADDER_THEOREM.md) | surface discriminant group *(shared)* |
@@ -105,7 +108,7 @@ Released under the MIT License (see [`LICENSE`](LICENSE)).
 ## References
 
 1. A. Degtyarev, I. Shimada, *On the topology of projective subspaces in complex Fermat varieties.* J. Math. Soc. Japan **68**:3 (2016), 975–996. arXiv:1405.4683.
-2. N. Elkies, *Mordell–Weil lattices in characteristic 2.* (the MW128 record packing.)
+2. N. D. Elkies, *Mordell–Weil lattices in characteristic 2. I: Construction and first properties*, IMRN 1994 no. 8, 343–361; *III: A Mordell–Weil lattice of rank 128*, Exp. Math. 10 (2001), 467–473, arXiv:math/0011171. (The MW128 record packing; data file `mv128.txt` on Elkies' page.)
 3. N. Aoki, T. Shioda, *Generators of the Néron–Severi group of a Fermat surface.* Progress in Mathematics **35**, Birkhäuser (1983), 1–12.
 4. H. Movasati, R. Villaflor, *Periods of linear algebraic cycles.* (the period formula behind the Bridge.)
 5. T. Shioda, *Some observations on Jacobi sums.* Advanced Studies in Pure Mathematics **12** (1987), 119–135.
